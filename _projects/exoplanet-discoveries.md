@@ -51,6 +51,6 @@ Total discoveries varied widely by year. The peaks show how discoveries entered 
 - [NASA Exoplanet Archive’s transit resources](https://exoplanetarchive.ipac.caltech.edu/docs/transit.html) and [NASA’s guide to finding exoplanets](https://science.nasa.gov/exoplanets/how-we-find-and-characterize/).
 
 <div class="links">
-<a href="{{ '/assets/exoplanets-nov-17-2026.csv' | relative_url }}">The Data</a>
-<a href="{{ site.github.repository_url }}/blob/{{ site.github.source.branch | default: 'main' }}/analysis.ipynb">The Analysis</a>
+{% include elements/button.html link="https://rishadjhangiani.github.io/is445-exoplanets/assets/exoplanets-nov-17-2026.csv" text="The Data" %}
+{% include elements/button.html link="https://github.com/rishadjhangiani/is445-exoplanets/blob/main/analysis.ipynb" text="The Analysis" %}
 </div>
