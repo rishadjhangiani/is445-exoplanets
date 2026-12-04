@@ -1,0 +1,6 @@
+title: Exoplanet discoveries
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+exclude: [README.md]

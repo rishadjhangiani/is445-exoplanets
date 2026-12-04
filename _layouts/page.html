@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }}</title>
+<style>
+:root{color-scheme:light;--ink:#17233b;--muted:#495b74;--accent:#127367;--line:#d9e3ee}
+*{box-sizing:border-box}body{margin:0;background:#f2f6fa;color:var(--ink);font:1.08rem/1.68 system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:clamp(1rem,5vw,4rem)}
+h1,h2{line-height:1.12;font-family:Georgia,serif}h1{font-size:clamp(2.6rem,7vw,5rem);letter-spacing:-.045em;margin:.3em 0}h2{font-size:clamp(1.7rem,4vw,2.6rem);margin-top:2em}
+p{max-width:72ch}a{color:#075e56;text-underline-offset:.18em}
+figure{margin:1.6rem 0;padding:clamp(.8rem,3vw,1.8rem);border:1px solid var(--line);border-radius:1rem;background:white}figcaption{font-size:.92rem;color:var(--muted)}
+.chart{width:100%;min-height:150px}.byline{color:var(--muted)}.lede{font-size:1.2rem}
+.links{display:flex;gap:.85rem;flex-wrap:wrap}.links a{padding:.55rem 1rem;border:1px solid var(--accent);border-radius:.5rem;font-weight:650}
+</style>
+{% for script in page.custom_js %}
+{% case script %}
+{% when 'vega.min' %}<script defer src="https://cdn.jsdelivr.net/npm/vega@5/build/vega.min.js"></script>
+{% when 'vega-lite.min' %}<script defer src="https://cdn.jsdelivr.net/npm/vega-lite@5/build/vega-lite.min.js"></script>
+{% when 'vega-embed.min' %}<script defer src="https://cdn.jsdelivr.net/npm/vega-embed@6/build/vega-embed.min.js"></script>
+{% when 'justcharts' %}<script defer src="{{ '/assets/charts.js' | relative_url }}"></script>
+{% endcase %}
+{% endfor %}
+</head>
+<body><main>{{ content }}</main></body>
+</html>
