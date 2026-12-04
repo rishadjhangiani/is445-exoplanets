@@ -1,6 +1,8 @@
 ---
 layout: page
 title: How we find planets beyond our solar system
+name: How we find planets beyond our solar system
+image: "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/06/STScI-01KTQRQV4XDP5XZRVJT8KB2MFA.jpg?fit=clip&h=2000&w=2000"
 tools: [Python, Jekyll, Vega-Lite]
 description: An interactive look at how discovery methods shape the exoplanet catalog.
 custom_js: [vega.min, vega-lite.min, vega-embed.min, justcharts]
